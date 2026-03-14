@@ -1,1 +1,2 @@
-# student-grade-manager
+# student-grade-manager Java OOPS
+A Student Grade Manager is a Java-based application designed to manage student academic records efficiently. The system allows users to store student details, calculate GPA, and generate structured grade reports using Object-Oriented Programming (OOP) principles. The project demonstrates clean code architecture, modular design, and effective handling of multiple student records.
